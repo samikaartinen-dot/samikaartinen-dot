@@ -91,6 +91,10 @@ Esikatselu: `python generator/build.py --offline --date 2027-05-01 --hour 13 --o
 - Säähaun aikakatkaisu näytti demo-sään (−3 °C lumi) → nyt viimeisin onnistunut sää tallentuu `data/state.json` → `last_weather` ja sitä käytetään varalla.
 - Esikatsele tiettyä reittiä: monkeypatchaa `workshop.pick_route` (ks. testi `test_only_peek_route_uses_crate_clip`).
 
+## Tarkistettu 21.12.2026
+- Ei koodimuutoksia 24.11. jälkeen, vain botin "update workshop" -commitit. Kaikki yllä oleva on edelleen voimassa.
+- LinkedIn-linkki jätetty tarkoituksella pois, lisätään kun profiilissa on jotain valmista näytettävää (README.md rivi 12, TODO-kommentti).
+
 ## Ideat (backlog)
 Samin ideoita, joita ei ole vielä toteutettu. Lisää uudet tänne, poista kun tehty.
 - (tyhjä – lisää seuraava idea)
