@@ -95,6 +95,11 @@ Esikatselu: `python generator/build.py --offline --date 2027-05-01 --hour 13 --o
 - Ei koodimuutoksia 24.11. jälkeen, vain botin "update workshop" -commitit. Kaikki yllä oleva on edelleen voimassa.
 - LinkedIn-linkki jätetty tarkoituksella pois, lisätään kun profiilissa on jotain valmista näytettävää (README.md rivi 12, TODO-kommentti).
 
+## Mihin jäin (2026-12-21)
+- Tehty: HANDOFF.md tarkistettu ja päivitetty, ei koodimuutoksia 24.11. jälkeen.
+- Kesken: LinkedIn-linkki (README.md rivi 12), lisätään kun profiilissa on jotain valmista.
+- Seuraava askel (15 min): Sähkövalo breadboard, ensimmäinen vaihe ohjeesta `docs/ohjeet/perusmalli-breadboard-kokoonpano.pdf` (työpaja ~/Projektit/sahkovalo).
+
 ## Ideat (backlog)
 Samin ideoita, joita ei ole vielä toteutettu. Lisää uudet tänne, poista kun tehty.
 - (tyhjä – lisää seuraava idea)
