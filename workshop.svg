@@ -176,8 +176,8 @@
 <circle cx="563.5" cy="90.7" r="1.6" fill="#555b77"/>
 <circle cx="573.8" cy="84.7" r="1.6" fill="#555b77"/>
 <text transform="matrix(0.8660 -0.5 0 1 559.5 103.4)" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="6.5" font-weight="700" fill="#ffffff">JOULUKUU</text>
-<text transform="matrix(0.8660 -0.5 0 1 559.5 129.7)" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="24" font-weight="800" fill="#1d2133">20</text>
-<text transform="matrix(0.8660 -0.5 0 1 559.5 141.6)" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="5.6" font-weight="700" fill="#d8343f">JOULUUN 4 PV</text>
+<text transform="matrix(0.8660 -0.5 0 1 559.5 129.7)" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="24" font-weight="800" fill="#1d2133">21</text>
+<text transform="matrix(0.8660 -0.5 0 1 559.5 141.6)" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="5.6" font-weight="700" fill="#d8343f">JOULUUN 3 PV</text>
 <polygon points="304.8,315.7 476.9,216.3 476.9,133.5 304.8,232.9" fill="#0d0f18" />
 <polygon points="309.7,267.8 327.8,257.3 327.8,224.9 309.7,235.4" fill="#1f2333" />
 <line x1="309.7" y1="251.6" x2="327.8" y2="241.1" stroke="#000" stroke-width="1.2" />
@@ -261,12 +261,12 @@
 <polygon points="533.0,255.2 617.1,303.8 617.1,288.7 533.0,240.1" fill="#b5874c" /><polygon points="701.3,255.2 617.1,303.8 617.1,288.7 701.3,240.1" fill="#8c6434" /><polygon points="617.1,191.5 701.3,240.1 617.1,288.7 533.0,240.1" fill="#d9b47a" />
 <polygon points="617.1,195.8 693.8,240.1 617.1,284.3 540.5,240.1" fill="#0c1018" />
 <ellipse cx="617.1" cy="202.3" rx="5.8" ry="3.3" fill="#1b2232"></ellipse>
-<ellipse cx="626.5" cy="207.7" rx="5.8" ry="3.3" fill="#1b2232"></ellipse>
-<ellipse cx="635.9" cy="213.1" rx="5.8" ry="3.3" fill="#0e4429"></ellipse>
-<ellipse cx="645.2" cy="218.5" rx="5.8" ry="3.3" fill="#39d353" filter="url(#glow)"></ellipse>
-<ellipse cx="654.6" cy="223.9" rx="5.8" ry="3.3" fill="#1b2232"></ellipse>
-<ellipse cx="663.9" cy="229.3" rx="5.8" ry="3.3" fill="#006d32" filter="url(#glow)"></ellipse>
-<ellipse cx="673.3" cy="234.7" rx="5.8" ry="3.3" fill="#26a641" filter="url(#glow)"></ellipse>
+<ellipse cx="626.5" cy="207.7" rx="5.8" ry="3.3" fill="#0e4429"></ellipse>
+<ellipse cx="635.9" cy="213.1" rx="5.8" ry="3.3" fill="#39d353" filter="url(#glow)"></ellipse>
+<ellipse cx="645.2" cy="218.5" rx="5.8" ry="3.3" fill="#1b2232"></ellipse>
+<ellipse cx="654.6" cy="223.9" rx="5.8" ry="3.3" fill="#006d32" filter="url(#glow)"></ellipse>
+<ellipse cx="663.9" cy="229.3" rx="5.8" ry="3.3" fill="#26a641" filter="url(#glow)"></ellipse>
+<ellipse cx="673.3" cy="234.7" rx="5.8" ry="3.3" fill="#1b2232"></ellipse>
 <ellipse cx="682.6" cy="240.1" rx="5.8" ry="3.3" fill="#1b2232"></ellipse>
 <ellipse cx="607.8" cy="207.7" rx="5.8" ry="3.3" fill="#1b2232"></ellipse>
 <ellipse cx="617.1" cy="213.1" rx="5.8" ry="3.3" fill="#1b2232"></ellipse>
@@ -279,8 +279,8 @@
 <ellipse cx="598.4" cy="213.1" rx="5.8" ry="3.3" fill="#1b2232"></ellipse>
 <ellipse cx="607.8" cy="218.5" rx="5.8" ry="3.3" fill="#1b2232"></ellipse>
 <ellipse cx="617.1" cy="223.9" rx="5.8" ry="3.3" fill="#1b2232"></ellipse>
-<ellipse cx="626.5" cy="229.3" rx="5.8" ry="3.3" fill="#1b2232"></ellipse>
-<ellipse cx="635.9" cy="234.7" rx="5.8" ry="3.3" fill="#0e4429"></ellipse>
+<ellipse cx="626.5" cy="229.3" rx="5.8" ry="3.3" fill="#0e4429"></ellipse>
+<ellipse cx="635.9" cy="234.7" rx="5.8" ry="3.3" fill="#1b2232"></ellipse>
 <ellipse cx="645.2" cy="240.1" rx="5.8" ry="3.3" fill="#1b2232"></ellipse>
 <ellipse cx="654.6" cy="245.5" rx="5.8" ry="3.3" fill="#1b2232"></ellipse>
 <ellipse cx="663.9" cy="250.9" rx="5.8" ry="3.3" fill="#1b2232"></ellipse>
@@ -288,39 +288,39 @@
 <ellipse cx="598.4" cy="223.9" rx="5.8" ry="3.3" fill="#1b2232"></ellipse>
 <ellipse cx="607.8" cy="229.3" rx="5.8" ry="3.3" fill="#1b2232"></ellipse>
 <ellipse cx="617.1" cy="234.7" rx="5.8" ry="3.3" fill="#1b2232"></ellipse>
-<ellipse cx="626.5" cy="240.1" rx="5.8" ry="3.3" fill="#1b2232"></ellipse>
-<ellipse cx="635.9" cy="245.5" rx="5.8" ry="3.3" fill="#26a641" filter="url(#glow)"></ellipse>
+<ellipse cx="626.5" cy="240.1" rx="5.8" ry="3.3" fill="#26a641" filter="url(#glow)"></ellipse>
+<ellipse cx="635.9" cy="245.5" rx="5.8" ry="3.3" fill="#39d353" filter="url(#glow)"></ellipse>
 <ellipse cx="645.2" cy="250.9" rx="5.8" ry="3.3" fill="#39d353" filter="url(#glow)"></ellipse>
 <ellipse cx="654.6" cy="256.3" rx="5.8" ry="3.3" fill="#39d353" filter="url(#glow)"></ellipse>
-<ellipse cx="579.7" cy="223.9" rx="5.8" ry="3.3" fill="#39d353" filter="url(#glow)"></ellipse>
-<ellipse cx="589.1" cy="229.3" rx="5.8" ry="3.3" fill="#0e4429"></ellipse>
+<ellipse cx="579.7" cy="223.9" rx="5.8" ry="3.3" fill="#0e4429"></ellipse>
+<ellipse cx="589.1" cy="229.3" rx="5.8" ry="3.3" fill="#1b2232"></ellipse>
 <ellipse cx="598.4" cy="234.7" rx="5.8" ry="3.3" fill="#1b2232"></ellipse>
-<ellipse cx="607.8" cy="240.1" rx="5.8" ry="3.3" fill="#1b2232"></ellipse>
-<ellipse cx="617.1" cy="245.5" rx="5.8" ry="3.3" fill="#006d32" filter="url(#glow)"></ellipse>
-<ellipse cx="626.5" cy="250.9" rx="5.8" ry="3.3" fill="#26a641" filter="url(#glow)"></ellipse>
-<ellipse cx="635.9" cy="256.3" rx="5.8" ry="3.3" fill="#39d353" filter="url(#glow)"></ellipse>
-<ellipse cx="645.2" cy="261.7" rx="5.8" ry="3.3" fill="#1b2232"></ellipse>
-<ellipse cx="570.4" cy="229.3" rx="5.8" ry="3.3" fill="#0e4429"></ellipse>
+<ellipse cx="607.8" cy="240.1" rx="5.8" ry="3.3" fill="#006d32" filter="url(#glow)"></ellipse>
+<ellipse cx="617.1" cy="245.5" rx="5.8" ry="3.3" fill="#26a641" filter="url(#glow)"></ellipse>
+<ellipse cx="626.5" cy="250.9" rx="5.8" ry="3.3" fill="#39d353" filter="url(#glow)"></ellipse>
+<ellipse cx="635.9" cy="256.3" rx="5.8" ry="3.3" fill="#1b2232"></ellipse>
+<ellipse cx="645.2" cy="261.7" rx="5.8" ry="3.3" fill="#0e4429"></ellipse>
+<ellipse cx="570.4" cy="229.3" rx="5.8" ry="3.3" fill="#1b2232"></ellipse>
 <ellipse cx="579.7" cy="234.7" rx="5.8" ry="3.3" fill="#1b2232"></ellipse>
-<ellipse cx="589.1" cy="240.1" rx="5.8" ry="3.3" fill="#1b2232"></ellipse>
+<ellipse cx="589.1" cy="240.1" rx="5.8" ry="3.3" fill="#39d353" filter="url(#glow)"></ellipse>
 <ellipse cx="598.4" cy="245.5" rx="5.8" ry="3.3" fill="#39d353" filter="url(#glow)"></ellipse>
-<ellipse cx="607.8" cy="250.9" rx="5.8" ry="3.3" fill="#39d353" filter="url(#glow)"></ellipse>
-<ellipse cx="617.1" cy="256.3" rx="5.8" ry="3.3" fill="#26a641" filter="url(#glow)"></ellipse>
+<ellipse cx="607.8" cy="250.9" rx="5.8" ry="3.3" fill="#26a641" filter="url(#glow)"></ellipse>
+<ellipse cx="617.1" cy="256.3" rx="5.8" ry="3.3" fill="#1b2232"></ellipse>
 <ellipse cx="626.5" cy="261.7" rx="5.8" ry="3.3" fill="#1b2232"></ellipse>
 <ellipse cx="635.9" cy="267.1" rx="5.8" ry="3.3" fill="#1b2232"></ellipse>
 <ellipse cx="561.0" cy="234.7" rx="5.8" ry="3.3" fill="#1b2232"></ellipse>
 <ellipse cx="570.4" cy="240.1" rx="5.8" ry="3.3" fill="#1b2232"></ellipse>
-<ellipse cx="579.7" cy="245.5" rx="5.8" ry="3.3" fill="#1b2232"></ellipse>
-<ellipse cx="589.1" cy="250.9" rx="5.8" ry="3.3" fill="#26a641" filter="url(#glow)"></ellipse>
+<ellipse cx="579.7" cy="245.5" rx="5.8" ry="3.3" fill="#26a641" filter="url(#glow)"></ellipse>
+<ellipse cx="589.1" cy="250.9" rx="5.8" ry="3.3" fill="#1b2232"></ellipse>
 <ellipse cx="598.4" cy="256.3" rx="5.8" ry="3.3" fill="#1b2232"></ellipse>
 <ellipse cx="607.8" cy="261.7" rx="5.8" ry="3.3" fill="#1b2232"></ellipse>
 <ellipse cx="617.1" cy="267.1" rx="5.8" ry="3.3" fill="#1b2232"></ellipse>
-<ellipse cx="626.5" cy="272.5" rx="5.8" ry="3.3" fill="#1b2232"></ellipse>
+<ellipse cx="626.5" cy="272.5" rx="5.8" ry="3.3" fill="#39d353" filter="url(#glow)"></ellipse>
 <ellipse cx="551.7" cy="240.1" rx="5.8" ry="3.3" fill="#39d353" filter="url(#glow)"></ellipse>
 <ellipse cx="561.0" cy="245.5" rx="5.8" ry="3.3" fill="#39d353" filter="url(#glow)"></ellipse>
 <ellipse cx="570.4" cy="250.9" rx="5.8" ry="3.3" fill="#39d353" filter="url(#glow)"></ellipse>
 <ellipse cx="579.7" cy="256.3" rx="5.8" ry="3.3" fill="#39d353" filter="url(#glow)"></ellipse>
-<ellipse cx="589.1" cy="261.7" rx="5.8" ry="3.3" fill="#39d353" filter="url(#glow)"></ellipse>
+<ellipse cx="589.1" cy="261.7" rx="5.8" ry="3.3" fill="#1b2232"></ellipse>
 <ellipse cx="598.4" cy="267.1" rx="5.8" ry="3.3" fill="#1b2232"></ellipse>
 <ellipse cx="607.8" cy="272.5" rx="5.8" ry="3.3" fill="#1b2232"></ellipse>
 <ellipse cx="617.1" cy="277.9" rx="5.8" ry="3.3" fill="#1b2232"><animate attributeName="opacity" values="1;0.3;1" dur="1.4s" repeatCount="indefinite"/></ellipse>
@@ -477,7 +477,7 @@
 <polygon points="693.5,458.4 734.1,481.8 734.1,478.2 693.5,454.8" fill="#b88a52" /><polygon points="765.2,463.8 734.1,481.8 734.1,478.2 765.2,460.2" fill="#a5783f" /><polygon points="724.7,436.8 765.2,460.2 734.1,478.2 693.5,454.8" fill="#d9b47a" />
 <polygon points="693.5,454.8 734.1,478.2 734.1,474.6 693.5,451.2" fill="#c79a5d" /><polygon points="765.2,460.2 734.1,478.2 734.1,474.6 765.2,456.6" fill="#b5874c" /><polygon points="724.7,433.2 765.2,456.6 734.1,474.6 693.5,451.2" fill="#e8c48c" />
 <polygon points="693.5,451.2 734.1,474.6 734.1,471.0 693.5,447.6" fill="#b88a52" /><polygon points="765.2,456.6 734.1,474.6 734.1,471.0 765.2,453.0" fill="#a5783f" /><polygon points="724.7,429.6 765.2,453.0 734.1,471.0 693.5,447.6" fill="#d9b47a" />
-<text x="771.8" y="505.7" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="13" fill="#c9b08a">52 commits</text><text x="771.8" y="520.7" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="13" fill="#c9b08a">this week</text>
+<text x="771.8" y="505.7" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="13" fill="#c9b08a">43 commits</text><text x="771.8" y="520.7" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="13" fill="#c9b08a">this week</text>
 <polygon points="543.3,390.4 547.0,392.5 547.0,349.3 543.3,347.2" fill="#7a5534" /><polygon points="550.7,390.4 547.0,392.5 547.0,349.3 550.7,347.2" fill="#5e4128" /><polygon points="547.0,345.0 550.7,347.2 547.0,349.3 543.3,347.2" fill="#6b4a2e" />
 <polygon points="568.2,404.8 571.9,406.9 571.9,363.7 568.2,361.6" fill="#7a5534" /><polygon points="575.7,404.8 571.9,406.9 571.9,363.7 575.7,361.6" fill="#5e4128" /><polygon points="571.9,359.4 575.7,361.6 571.9,363.7 568.2,361.6" fill="#6b4a2e" />
 <polygon points="518.3,404.8 522.1,406.9 522.1,363.7 518.3,361.6" fill="#7a5534" /><polygon points="525.8,404.8 522.1,406.9 522.1,363.7 525.8,361.6" fill="#5e4128" /><polygon points="522.1,359.4 525.8,361.6 522.1,363.7 518.3,361.6" fill="#6b4a2e" />
@@ -608,7 +608,7 @@
 <text x="571.8" y="433.2" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#c9d1ff" opacity="0">z<animate attributeName="opacity" values="0;0.9;0" dur="3s" begin="1.2s" repeatCount="indefinite"/></text>
 <text x="44" y="64" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="30" font-weight="800" fill="#f3f0e6">Sami Kaartinen</text>
 <text x="46" y="92" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="16" fill="#8b95c9">Teacher · Maker · Future AI developer</text>
-<text x="46" y="130" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="14" fill="#7a84b8">Helsinki +5°C ☁  ·  20.12.2026  ·  updated 23:33</text>
+<text x="46" y="130" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="14" fill="#7a84b8">Helsinki +5°C ☁  ·  21.12.2026  ·  updated 03:14</text>
 <text x="46" y="196" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="14" fill="#8b95c9" letter-spacing="2">VISITORS</text>
 <rect x="44" y="206" width="194" height="76" rx="10" fill="#1b1410" stroke="#8a6a4a" stroke-width="1.5"/>
 <rect x="54" y="214" width="30" height="60" rx="15" fill="#120d0a" stroke="#6b5238" stroke-width="1"/><rect x="58" y="218" width="5" height="52" rx="2.5" fill="#ffffff" opacity="0.06"/><text x="69" y="258" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="34" font-weight="700" fill="#ff8a2a" filter="url(#glow)">0</text>
