@@ -1,7 +1,7 @@
 {
-  "own_counter_fetches": 90,
+  "own_counter_fetches": 91,
   "last_weather": {
-    "temp": 5,
-    "kind": "cloudy"
+    "temp": 4,
+    "kind": "rain"
   }
 }
